@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from 'react'
+import { createContext, useContext, useEffect, useState } from 'react'
 import { translations, defaultLang } from '../i18n/translations'
 import { getPostBySlug } from '../data/posts'
 import { getZipperPage } from '../data/zipperPages'
@@ -108,6 +108,12 @@ function initialLang() {
 
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState(initialLang)
+  // 06.12.2026 (Andreas-Go, DE-Einstieg): aktuelle Sprache fuer die Sitzung merken, auch wenn sie
+  // aus der Adresse kommt (z. B. deutsche Leistungsseite). Sonst landet "Startseite"/"Kontakt" (Link auf /,
+  // volles Neuladen) auf EN. Prerender oeffnet je Route eine neue Seite, / bleibt dort EN.
+  useEffect(() => {
+    try { window.sessionStorage.setItem('pc_lang', lang) } catch (e) { /* privat/blockiert */ }
+  }, [lang])
   const t = translations[lang]
   // E-books always shown in EN when BG is selected (books not available in Bulgarian)
   const tBooks = lang === 'bg' ? translations['en'] : t
