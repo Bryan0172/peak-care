@@ -72,8 +72,35 @@ const HOME_JSONLD = {
   ],
 }
 
+// 06.12.2026 (Andreas-Go im SEO-Chat): Wintereinstieg Feuchte/Schimmel direkt unter dem Hero.
+// BG fuehrt auf die BG-Seite /ogled-muhal-vlaga/, weil der Sofort-Check nur DE/EN vorliegt.
+const WINTER = {
+  de: {
+    label: 'Winter in Bulgarien',
+    h: 'Feuchte Wände, Schimmel in den Ecken, nasser Keller?',
+    p: 'In der Heizperiode zeigt sich, wo Feuchte im Haus sitzt. Mit dem kostenlosen Schimmel-Sofort-Check sehen Sie in wenigen Minuten, wie dringend es ist. Oder Sie schicken uns direkt Ihre Anfrage.',
+    b1: 'Schimmel-Sofort-Check (kostenlos)', href1: '/schimmel-sofort-check/',
+    b2: 'Anfrage senden',
+  },
+  en: {
+    label: 'Winter in Bulgaria',
+    h: 'Damp walls, mould in the corners, a wet basement?',
+    p: 'The heating season shows where moisture sits in a building. Our free mould self-check (PDF, English and German) tells you in a few minutes how urgent it is. Or send us your enquiry directly.',
+    b1: 'Free mould self-check', href1: '/schimmel-sofort-check/',
+    b2: 'Send an enquiry',
+  },
+  bg: {
+    label: 'Зима в България',
+    h: 'Влажни стени, мухъл по ъглите, мокро мазе?',
+    p: 'През отоплителния сезон се вижда къде в сградата има влага. Опишете ни какво виждате и ще ви кажем дали е нужен оглед на място.',
+    b1: 'Оглед за мухъл и влага', href1: '/ogled-muhal-vlaga/',
+    b2: 'Изпратете запитване',
+  },
+}
+
 export default function Home() {
   const { t, lang } = useLang()
+  const w = WINTER[lang] || WINTER.en
 
   const SEO_BY_LANG = {
     de: {
@@ -112,6 +139,25 @@ export default function Home() {
     <>
       {/* 1. Hero */}
       <Hero />
+
+      {/* 1a. Wintereinstieg Feuchte/Schimmel (06.12.2026) */}
+      <section id="winter-feuchte" className="bg-teal-950 border-t border-teal-800/60 py-8">
+        <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row md:items-center gap-5 md:gap-8">
+          <div className="flex-1 min-w-0">
+            <p className="text-teal-300 text-xs font-semibold uppercase tracking-widest mb-2">{w.label}</p>
+            <h2 className="text-white text-xl md:text-2xl font-bold leading-snug mb-2">{w.h}</h2>
+            <p className="text-gray-300 text-sm md:text-base leading-relaxed">{w.p}</p>
+          </div>
+          <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+            <a href={w.href1} className="flex items-center justify-center bg-teal-500 hover:bg-teal-400 text-white font-bold px-6 py-3 rounded-xl transition-colors text-center">
+              {w.b1}
+            </a>
+            <a href="#kontakt" className="flex items-center justify-center bg-white/5 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-xl border border-white/15 transition-colors text-center">
+              {w.b2}
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* 1b. Renovation Pillars strip */}
       <section className="bg-gray-900 border-y border-gray-800 py-10">
