@@ -296,7 +296,7 @@ export const translations = {
   bg: {
     nav: {
       home: 'Начало',
-      blog: 'Блог',
+      blog: 'Блог (EN/DE)',
       services: 'Услуги',
       contact: 'Контакт',
       call: 'Обади се',
