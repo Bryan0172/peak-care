@@ -94,12 +94,13 @@ export default function BlogPost() {
 
   // Feuchte- und Schimmel-Ratgeber fuehren direkt zu den passenden Leistungsseiten (15.12.2026)
   const isEnPost = post.lang === 'en'
-  const isMoisturePost = !isUnlisted(post) && /schimmel|mold|feucht|damp/.test(slug)
+  // Waermeplanung behandelt deutsches Recht, nicht Bulgarien: dort kein Kasten
+  const isMoisturePost = !isUnlisted(post) && slug !== 'waermeplanung-2026-heizung-feuchte' && /schimmel|mold|feucht|damp/.test(slug)
   const moistureServices = isEnPost
     ? [
         { to: '/service/mold-removal-bansko', label: 'Mold Removal in Bansko' },
         { to: '/service/mold-removal-sofia', label: 'Mold Removal in Sofia' },
-        { to: '/mould-damp-site-visit-bulgaria', label: 'Mould & Damp Site Visit' },
+        { to: '/mould-damp-site-visit-bulgaria', label: 'Mold & Damp Site Visit' },
       ]
     : [
         { to: '/service/schimmelbeseitigung-bansko', label: 'Schimmelbeseitigung in Bansko' },
