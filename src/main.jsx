@@ -36,8 +36,21 @@ try {
   // Herkunft ist Zusatzinfo und darf NIE ein Sendehindernis fuer einen Lead sein.
 }
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-)
+// Das vorgerenderte HTML bleibt stehen, bis der Code der aufgerufenen Seite geladen ist.
+// Sonst ersetzt der Lade-Platzhalter kurz den fertigen Inhalt (Layout-Sprung, 15.12.2026).
+function preloadPage() {
+  const p = window.location.pathname.replace(/\/$/, '') || '/'
+  if (p === '/' || p === '/en' || p === '/bg') return import('./pages/Home')
+  if (p.startsWith('/blog/')) return import('./pages/BlogPost')
+  return Promise.resolve()
+}
+
+function start() {
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  )
+}
+
+preloadPage().then(start, start)

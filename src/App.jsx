@@ -65,7 +65,8 @@ function HashScroll() {
 
 function PageLoader() {
   return (
-    <div className="flex items-center justify-center min-h-[40vh]">
+    // Volle Hoehe: sonst springt die Fusszeile beim Laden ins Bild (Layout-Sprung 0,52; 15.12.2026)
+    <div className="flex items-center justify-center min-h-screen">
       <div className="w-8 h-8 border-2 border-teal-500 border-t-transparent rounded-full animate-spin" />
     </div>
   )
