@@ -92,6 +92,22 @@ export default function BlogPost() {
   ].slice(0, 4)
   const heroImg = POST_IMAGES[slug]
 
+  // Feuchte- und Schimmel-Ratgeber fuehren direkt zu den passenden Leistungsseiten (15.12.2026)
+  const isEnPost = post.lang === 'en'
+  // Waermeplanung behandelt deutsches Recht, nicht Bulgarien: dort kein Kasten
+  const isMoisturePost = !isUnlisted(post) && slug !== 'waermeplanung-2026-heizung-feuchte' && /schimmel|mold|feucht|damp/.test(slug)
+  const moistureServices = isEnPost
+    ? [
+        { to: '/service/mold-removal-bansko', label: 'Mold Removal in Bansko' },
+        { to: '/service/mold-removal-sofia', label: 'Mold Removal in Sofia' },
+        { to: '/mould-damp-site-visit-bulgaria', label: 'Mold & Damp Site Visit' },
+      ]
+    : [
+        { to: '/service/schimmelbeseitigung-bansko', label: 'Schimmelbeseitigung in Bansko' },
+        { to: '/service/schimmelbeseitigung-sofia', label: 'Schimmelbeseitigung in Sofia' },
+        { to: '/service/kellerabdichtung-bansko', label: 'Kellerabdichtung in Bansko' },
+      ]
+
   return (
     <article className="min-h-screen bg-white">
       {/* <html lang> folgt der Frontmatter-Sprache des Posts, nicht dem globalen
@@ -153,6 +169,21 @@ export default function BlogPost() {
             <div className="text-xs text-gray-400">{formatDate(post.date, lang)}</div>
           </div>
         </div>
+
+        {isMoisturePost && (
+          <aside className="mb-10 rounded-2xl border border-teal-200 bg-teal-50 p-6">
+            <p className="font-bold text-gray-900 mb-3">
+              {isEnPost ? 'Mold or damp in your property in Bulgaria?' : 'Schimmel oder Feuchte in Ihrer Immobilie in Bulgarien?'}
+            </p>
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-3">
+              {moistureServices.map((s) => (
+                <Link key={s.to} to={s.to} className="text-teal-700 font-semibold underline underline-offset-2 hover:text-teal-900">
+                  {s.label} →
+                </Link>
+              ))}
+            </div>
+          </aside>
+        )}
 
         {/* Content */}
         <div className="prose-content">
