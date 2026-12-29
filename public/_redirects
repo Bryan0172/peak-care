@@ -1,3 +1,10 @@
+# 29.12.2026 (SEO): PirinStay verlinkt www.peakcare-bansko.com/home-bg (alte Seite). Direkt auf /bg/, ohne Zwischenschritt.
+https://peakcare-bansko.com/home-bg      https://peak-care.com/bg/  301!
+https://www.peakcare-bansko.com/home-bg  https://peak-care.com/bg/  301!
+http://peakcare-bansko.com/home-bg       https://peak-care.com/bg/  301!
+http://www.peakcare-bansko.com/home-bg   https://peak-care.com/bg/  301!
+/home-bg                                  /bg/                       301!
+
 # 04.10.2026 (SEO/GEO, web-health ⑩, Andreas: "wir nutzen die Domain aktiv"): peakcare-bansko.com
 # ist Netlify-Alias dieser Seite (vorher Namecheap-URL-Forward ohne HTTPS = Timeout). Alle Anfragen
 # auf diese Domain gehen mit 301 auf peak-care.com. MX/Mail der Domain liegen bei Google und sind
