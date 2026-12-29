@@ -154,6 +154,7 @@ Or download our **free Mold Instant Check** – 10 questions that immediately cl
 
 ## Related Articles
 
+- [Mold Removal in Bansko: Find the Cause, Fix It for Good](/service/mold-removal-bansko)
 - [Buying Property in Bulgaria as a Foreigner: The Honest Guide](/blog/buying-property-bulgaria-foreigners-honest-guide)
 - [Sound Insulation in Apartments: Solutions Against Noise](/blog/sound-insulation-apartment-noise-neighbours-solutions)
 - [Damp Basement: Causes and Permanent Waterproofing](/blog/damp-basement-causes-permanent-waterproofing)

@@ -154,6 +154,7 @@ Oder laden Sie unseren **kostenlosen Schimmel-Sofort-Check** herunter – 10 Fra
 
 ## Weiterführende Artikel
 
+- [Schimmelbeseitigung in Bansko: Ursache finden, dauerhaft sanieren](/service/schimmelbeseitigung-bansko)
 - [Immobilien in Bulgarien kaufen als Ausländer: Der ehrliche Leitfaden](/blog/immobilien-bulgarien-kaufen-auslaender-leitfaden)
 - [Renovierung und Umbau in Bulgarien: Was Eigentümer wirklich wissen müssen](/blog/renovierung-umbau-ausbau-bulgarien)
 - [Schallschutz in der Wohnung: Lösungen gegen Lärm](/blog/schallschutz-wohnung-laerm-nachbarn-loesungen)
