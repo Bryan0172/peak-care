@@ -1,15 +1,15 @@
 ---
 slug: feuchtigkeit-keller-ursachen-abdichtung
 lang: "de"
-title: Nasse Kellerwand – Ursachen erkennen & dauerhaft abdichten (Bulgarien-Ratgeber)
+title: Nasser Keller in Bulgarien – Ursachen & Abdichtung
 date: 2026-04-16
 author: Peak Care Team
-excerpt: Nasse Kellerwand? Kein Schönheitsfehler, sondern ein aktives Problem, das Ihr Gebäude von unten zerstört. Die häufigsten Ursachen erkennen, geprüfte Abdichtungsmethoden – begleitet von Peak Care vor Ort in Bulgarien.
+excerpt: Nasser Keller oder nasse Kellerwand? Beides ist kein Schönheitsfehler, sondern ein aktives Problem, das Ihr Gebäude von unten her schädigt. Die häufigsten Ursachen erkennen, geprüfte Abdichtungsmethoden – begleitet von Peak Care vor Ort in Bulgarien.
 category: Gebäudeschutz
 readingTime: 12 min
 ---
 
-Eine nasse Kellerwand wird oft jahrelang ignoriert. „Es riecht ein bisschen muffig, aber das ist halt so." Nein – das ist nicht einfach so. Eine nasse Kellerwand ist ein aktives Problem, das Ihr Gebäude von unten zerstört. Langsam, aber sicher.
+Ob nasser Keller oder nasse Kellerwand: Das Problem wird oft jahrelang ignoriert. „Es riecht ein bisschen muffig, aber das ist halt so." Nein – das ist nicht einfach so. Eine nasse Kellerwand ist ein aktives Problem, das Ihr Gebäude von unten zerstört. Langsam, aber sicher.
 
 In diesem Artikel zeigen wir Ihnen, wie Sie die Ursache identifizieren, welche Abdichtungsmethoden wirklich helfen – und wann Sie professionelle Hilfe brauchen.
 
@@ -161,6 +161,7 @@ Planen Sie den Kauf einer Immobilie in Bulgarien und wollen solche Ursachen vora
 
 ## Weiterführende Artikel
 
+- [Schimmelbeseitigung in Bansko: Ursache finden, dauerhaft sanieren](/service/schimmelbeseitigung-bansko)
 - [Schimmel im Keller: Ursachen und dauerhafte Beseitigung](/blog/schimmel-keller-ursachen-beseitigung)
 - [Schimmelflecken an der Wand dauerhaft entfernen](/blog/schimmelflecken-wand-entfernen-dauerhaft)
 - [Immobilie in Bulgarien kaufen – vorher prüfen lassen](/bauinspektion-vor-dem-kauf-bulgarien)

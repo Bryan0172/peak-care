@@ -101,6 +101,7 @@ Unser Tipp: Warten Sie nicht, bis der Schimmel sich ausgebreitet hat. Je früher
 
 ## Weiterführende Artikel
 
+- [Schimmelbeseitigung in Bansko: Ursache finden, dauerhaft sanieren](/service/schimmelbeseitigung-bansko)
 - [Immobilien in Bulgarien kaufen als Ausländer: Der ehrliche Leitfaden](/blog/immobilien-bulgarien-kaufen-auslaender-leitfaden)
 - [Renovierung und Umbau in Bulgarien: Was Eigentümer wirklich wissen müssen](/blog/renovierung-umbau-ausbau-bulgarien)
 - [Schallschutz in der Wohnung: Lösungen gegen Lärm](/blog/schallschutz-wohnung-laerm-nachbarn-loesungen)
